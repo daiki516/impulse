@@ -2,6 +2,7 @@ name: Release
 
 # A tag v1.2.3 publishes a release, v1.2.3-pre a pre-release: Impulse's updater tells them by that suffix.
 on:
+  workflow_dispatch:
   push:
     tags:
       - 'v*'
